@@ -1,7 +1,7 @@
 Name:           perl-Math-BigRat
 # Keep 4-digit version to compete with perl.spec
 Version:        0.2614
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Arbitrary big rational numbers
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/Math-BigRat/
@@ -65,6 +65,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 0.2614-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Wed Apr 18 2018 Petr Pisar <ppisar@redhat.com> - 0.2614-1
 - 0.2614 bump
 
